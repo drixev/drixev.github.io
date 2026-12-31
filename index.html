@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>drixev · Portfolio</title>
+  <meta name="description" content="Portfolio de drixev, ingeniero de sistemas y software engineer." data-i18n-attr="content:meta.desc">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal { opacity: 1; transform: none; } .dg-panel[hidden] { display: block; } .dg-chips, .dg-canvas { display: none; }</style></noscript>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a href="#" class="logo">~/drixev<span>_</span></a>
+      <div class="nav-right">
+        <ul>
+          <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a href="#experiencia" data-i18n="nav.exp">Lo que hago</a></li>
+          <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        </ul>
+        <a href="https://github.com/drixev" class="gh tip" target="_blank" rel="noopener"
+           data-tip="Ver mi perfil en GitHub" aria-label="Ver mi perfil en GitHub"
+           data-i18n-attr="data-tip:nav.ghTip;aria-label:nav.ghTip">
+          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button type="button" class="lang tip" id="lang-toggle"
+                data-tip="Switch to English" aria-label="Switch to English"
+                data-i18n-attr="data-tip:nav.langTip;aria-label:nav.langTip">
+          <span data-lang="es">ES</span><span class="sep">/</span><span data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="wrap">
+    <p class="hello mono">whoami</p>
+    <h1>drixev.<br><span class="dim"><span data-i18n="hero.role1">Ingeniero de</span> <span class="nowrap"><span data-i18n="hero.role2">sistemas.</span><span class="cursor"></span></span></span></h1>
+    <p class="intro" data-i18n="hero.intro">Soy ingeniero de sistemas y trabajo como senior software engineer, en backend y full-stack. Tengo más de 10 años de experiencia en el sector financiero, la industria y la educación. Uso agentes de IA para acelerar las entregas, tanto en el trabajo como en mis proyectos propios.</p>
+  </header>
+
+  <main class="wrap">
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="about reveal">
+      <h2 data-n="01" data-i18n="about.title">Sobre mí</h2>
+      <p data-i18n="about.p1">Suelo acabar trabajando en problemas que llevan tiempo sin resolver, como procesos que tardan horas o sistemas antiguos de los que depende todo el negocio. Antes de tocar nada, intento entender cómo funciona cada parte y por qué sigue ahí.</p>
+      <p data-i18n="about.p2">Fuera del trabajo, desarrollo herramientas propias para otros desarrolladores. Puedes encontrarlas más abajo.</p>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section id="experiencia" class="reveal">
+      <h2 data-n="02" data-i18n="exp.title">Lo que hago</h2>
+
+      <p class="lead" data-i18n="exp.lead">Así se reparte mi experiencia entre las piezas de un sistema. Elige un área o haz clic en un componente.</p>
+
+      <div class="dg">
+        <div class="dg-chips" role="tablist" aria-label="Áreas de experiencia" data-i18n-attr="aria-label:exp.areas">
+          <button type="button" class="dg-chip" role="tab" data-area="ai" data-i18n="exp.chip.ai">IA</button>
+          <button type="button" class="dg-chip" role="tab" data-area="perf" data-i18n="exp.chip.perf">Rendimiento</button>
+          <button type="button" class="dg-chip" role="tab" data-area="back" data-i18n="exp.chip.back">Migraciones</button>
+          <button type="button" class="dg-chip" role="tab" data-area="full" data-i18n="exp.chip.full">Full-stack</button>
+          <button type="button" class="dg-chip" role="tab" data-area="ldr" data-i18n="exp.chip.ldr">Liderazgo</button>
+        </div>
+
+        <div class="dg-canvas"><svg id="dg-svg" role="group" aria-label="Diagrama de los componentes de un sistema en los que he trabajado" data-i18n-attr="aria-label:exp.diagram"></svg></div>
+
+      <div class="dg-panel" role="tabpanel" data-area="ai" hidden>
+        <h3 data-i18n="exp.ai.title">IA en el desarrollo y en las aplicaciones</h3>
+        <p class="sum" data-i18n="exp.ai.sum">Uso agentes de IA para construir software a partir de especificaciones escritas. También hago asistentes que buscan respuestas en los documentos de una empresa.</p>
+        <p class="dg-eg" data-i18n="exp.eg">Ejemplos</p>
+        <ul>
+          <li data-i18n="exp.ai.1">Monté un flujo de desarrollo con agentes de IA que parte de especificaciones escritas. Con él, el equipo entrega en ciclos más cortos.</li>
+          <li data-i18n="exp.ai.2">También construí con LangGraph asistentes con RAG que combinan búsqueda semántica y búsqueda por palabras clave (pgvector y BM25) para responder preguntas sobre documentación técnica.</li>
+        </ul>
+        <div class="tags"><span>Claude Code</span><span>·</span><span>Cursor</span><span>·</span><span>SDD</span><span>·</span><span>CDD</span><span>·</span><span>LangGraph</span><span>·</span><span>RAG</span><span>·</span><span>pgvector</span><span>·</span><span>BM25</span></div>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" data-area="perf" hidden>
+        <h3 data-i18n="exp.perf.title">Rendimiento</h3>
+        <p class="sum" data-i18n="exp.perf.sum">Busco en qué parte de un sistema se va el tiempo, sea en la base de datos o en el código, y lo corrijo.</p>
+        <p class="dg-eg" data-i18n="exp.eg">Ejemplos</p>
+        <ul>
+          <li data-i18n="exp.perf.1">Un proceso de generación de reportes tardaba 6 horas. Lo reescribí con procesamiento paralelo y optimicé sus consultas a la base de datos. Pasó a tardar 15 minutos.</li>
+          <li data-i18n="exp.perf.3">Reorganicé el frontend React de una aplicación que se renderizaba de más. Los renderizados innecesarios bajaron a la mitad.</li>
+        </ul>
+        <div class="tags"><span>.NET</span><span>·</span><span>SQL Server</span><span>·</span><span>React</span><span>·</span><span>Zustand</span><span>·</span><span>Zod</span></div>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" data-area="back" hidden>
+        <h3 data-i18n="exp.back.title">Migración de sistemas antiguos</h3>
+        <p class="sum" data-i18n="exp.back.sum">He pasado varios sistemas heredados a la nube o a la web sin que el negocio tuviera que parar.</p>
+        <p class="dg-eg" data-i18n="exp.eg">Ejemplos</p>
+        <ul>
+          <li data-i18n="exp.back.1">Diseñé los contratos SOAP y REST para migrar varias APIs y sus integraciones con otros sistemas.</li>
+          <li data-i18n="exp.back.2">Pasé APIs heredadas a AWS Lambda. Rehíce desde cero un microservicio de carga masiva de datos.</li>
+          <li data-i18n="exp.back.3">Llevé una aplicación de escritorio a la web conservando su lógica de negocio.</li>
+        </ul>
+        <div class="tags"><span>AWS Lambda</span><span>·</span><span>S3</span><span>·</span><span>REST/SOAP</span><span>·</span><span>.NET</span><span>·</span><span>Node.js</span></div>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" data-area="full" hidden>
+        <h3 data-i18n="exp.full.title">Desarrollo full-stack</h3>
+        <p class="sum" data-i18n="exp.full.sum">Puedo hacerme cargo de una aplicación entera, desde la base de datos hasta la interfaz.</p>
+        <p class="dg-eg" data-i18n="exp.eg">Ejemplos</p>
+        <ul>
+          <li data-i18n="exp.full.1">Hice dos aplicaciones para una plataforma educativa con más de 10.000 usuarios. Diseñé la base de datos y la arquitectura de ambas.</li>
+          <li data-i18n="exp.full.2">He trabajado en una plataforma de análisis de datos, donde participé desde las decisiones de arquitectura hasta el código.</li>
+          <li data-i18n="exp.full.3">En una consultora mantuve varias aplicaciones empresariales y añadí mejoras para sus usuarios.</li>
+        </ul>
+        <div class="tags"><span>React</span><span>·</span><span>Next.js</span><span>·</span><span>Angular</span><span>·</span><span>.NET Core</span><span>·</span><span>JWT</span></div>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" data-area="ldr" hidden>
+        <h3 data-i18n="exp.ldr.title">Liderazgo técnico</h3>
+        <p class="sum" data-i18n="exp.ldr.sum">He liderado equipos pequeños. Enseñar es algo que pasa de forma natural en el día a día del equipo y lo hago con gusto, porque explicar me ayuda a entender mejor lo que todavía no está claro. Buena parte de mi trabajo como líder es revisar código y desbloquear a otros.</p>
+        <p class="dg-eg" data-i18n="exp.eg">Ejemplos</p>
+        <ul>
+          <li data-i18n="exp.ldr.1">Lideré a 6 ingenieros en una migración e hice de puente con el equipo de negocio.</li>
+          <li data-i18n="exp.ldr.2">Con revisiones de código estructuradas, ayudé a desarrolladores junior a resolver en 3 días tareas que estaban estimadas en una semana.</li>
+          <li data-i18n="exp.ldr.3">En otro proyecto bajé el ratio de deuda técnica que calcula SonarQube por debajo del 5%, corrigiendo los problemas que marcaba.</li>
+        </ul>
+        <div class="tags"><span data-i18n="exp.ldr.tag1">Mentoría</span><span>·</span><span>Code review</span><span>·</span><span>SonarQube</span><span>·</span><span>Agile/Scrum</span></div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos" class="reveal">
+      <h2 data-n="03" data-i18n="proj.title">Proyectos</h2>
+      <p class="lead" data-i18n="proj.lead">Proyectos personales. El código de todos está en GitHub.</p>
+      <div class="projects">
+
+        <article class="project">
+          <h3 data-i18n="proj.vsc.title">Extensiones para VS Code</h3>
+          <ul class="items">
+            <li><a href="https://github.com/drixev-tools/atlas">Atlas Graph</a><span class="desc" data-i18n="proj.vsc.atlas">Dibuja un grafo con las funciones de un proyecto y sus dependencias. Sirve para entender código ajeno y ver a qué afecta un cambio.</span></li>
+            <li><a href="https://github.com/drixev-tools/git-coach">Git Coach</a><span class="desc" data-i18n="proj.vsc.git">Muestra qué comando de Git se ejecuta en cada paso.</span></li>
+            <li><a href="https://github.com/drixev-tools/time-boss">Time Boss</a><span class="desc" data-i18n="proj.vsc.time">Temporizador para trabajar por bloques que registra cuánto tiempo programas.</span></li>
+          </ul>
+          <div class="tags"><span>VS Code</span><span>·</span><span>TypeScript</span></div>
+          <div class="links">
+            <a href="https://marketplace.visualstudio.com/publishers/drixev">Marketplace ↗</a>
+            <a href="https://open-vsx.org/namespace/drixev">Open VSX ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3 data-i18n="proj.npm.title">Paquetes npm</h3>
+          <ul class="items">
+            <li><a href="https://github.com/drixev-tools/sage">@drixev/sage</a><span class="desc" data-i18n="proj.npm.sage">Escribe los mensajes de commit con IA.</span></li>
+            <li><a href="https://github.com/drixev-tools/easy-fetch">@drixev/easy-fetch</a><span class="desc" data-i18n="proj.npm.fetch">Envoltorio pequeño sobre la Fetch API para hacer peticiones HTTP con menos código.</span></li>
+            <li><a href="https://github.com/drixev-tools/sortzilla">@drixev/sortzilla</a><span class="desc" data-i18n="proj.npm.sort">Algoritmos de ordenamiento clásicos en TypeScript.</span></li>
+          </ul>
+          <div class="tags"><span>TypeScript</span><span>·</span><span data-i18n="proj.npm.tagAI">IA</span><span>·</span><span>npm</span></div>
+          <div class="links">
+            <a href="https://www.npmjs.com/~drixev">npm ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>explorer-size</h3>
+          <p data-i18n="proj.explorer">App de escritorio para Windows que muestra qué carpetas ocupan más espacio en el disco.</p>
+          <div class="tags"><span>C#</span><span>·</span><span>Windows</span><span>·</span><span>Desktop</span></div>
+          <div class="links">
+            <a href="https://github.com/drixev-tools/explorer-size" data-i18n="proj.code">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>simple-bulk-mailer</h3>
+          <p data-i18n="proj.mailer">Herramienta autoalojada para enviar boletines y avisos a tu propia lista de contactos.</p>
+          <div class="tags"><span>TypeScript</span><span>·</span><span>Self-hosted</span></div>
+          <div class="links">
+            <a href="https://github.com/drixev-tools/simple-bulk-mailer" data-i18n="proj.code">Código ↗</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="more mono"><span data-i18n="proj.more">Todos los repositorios en</span> <a href="https://github.com/orgs/drixev-tools/repositories">github.com/drixev-tools ↗</a></p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="reveal">
+      <h2 data-n="04">Skills</h2>
+      <div class="skill-group">
+        <h3 data-i18n="skills.lang">Lenguajes</h3>
+        <div class="skills">
+          <span>Python</span><span>C#</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>VB6</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Frameworks</h3>
+        <div class="skills">
+          <span>FastAPI</span><span>.NET Framework/Core</span><span>Node.js</span><span>Express</span><span>Fastify</span><span>React</span><span>Next.js</span><span>Angular</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills.ai">IA</h3>
+        <div class="skills">
+          <span>LangGraph</span><span>RAG</span><span>pgvector</span><span>Spec-Driven Development</span><span>Context-Driven Development</span><span>Claude Code</span><span>Cursor</span><span>Orca</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills.cloud">Cloud y datos</h3>
+        <div class="skills">
+          <span>AWS Lambda</span><span>API Gateway</span><span>DynamoDB</span><span>S3</span><span>Cognito</span><span>Azure Functions</span><span>PostgreSQL</span><span>SQL Server</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="skills.arch">Arquitectura y prácticas</h3>
+        <div class="skills">
+          <span data-i18n="skills.micro">Microservicios</span><span>Clean Architecture</span><span>Serverless</span><span>REST/SOAP</span><span>JWT/OAuth</span><span>Docker</span><span>Git</span><span>CI/CD</span><span>SonarQube</span><span>Agile/Scrum</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Testing</h3>
+        <div class="skills">
+          <span>xUnit</span><span>Jest</span><span>Vitest</span><span>React Testing Library</span><span>Jasmine</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap mono">
+    © <span id="year"></span> drixev
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="diagram.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
